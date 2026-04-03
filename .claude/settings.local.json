@@ -1,7 +1,11 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git)"
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(node -e \"const l = require\\('lucide-react'\\); const icons = Object.keys\\(l\\); console.log\\(icons.filter\\(i => /git|link|twitter|x |social/i.test\\(i\\)\\).join\\('\\\\n'\\)\\)\")",
+      "Bash(grep -E '\"[A-Z][^\"]{3,}\"')"
     ]
   }
 }
